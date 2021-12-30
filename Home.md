@@ -8,7 +8,8 @@
 |2|Ateeq Ahmed|Hubli|
 |3|Sandeep Mane|Ramdurg|
 
-* ### Photo
+* ### Photos
+https://www.instagram.com/p/CX_VByRhRxs/?utm_medium=copy_link
 
 * ### Hobbies/Interests
 
